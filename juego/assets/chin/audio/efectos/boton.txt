@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: boton.wav (sonido corto).
+Poner el archivo real con ese nombre y borrar este .txt.

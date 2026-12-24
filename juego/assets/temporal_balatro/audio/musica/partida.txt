@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: partida.ogg (en bucle).
+Poner el archivo real con ese nombre y borrar este .txt.

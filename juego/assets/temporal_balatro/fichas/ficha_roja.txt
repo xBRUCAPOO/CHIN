@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: ficha_roja.png (tamaño a definir).
+Poner el archivo real con ese nombre y borrar este .txt.

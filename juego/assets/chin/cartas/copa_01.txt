@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: copa_01.png (71×95 px, fondo transparente).
+Poner el archivo real con ese nombre y borrar este .txt.

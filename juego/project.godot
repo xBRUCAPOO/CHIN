@@ -1,0 +1,63 @@
+; Configuración inicial de CHIN. Godot reescribe este archivo (y borra los comentarios)
+; al guardar cambios desde el editor; los motivos quedan explicados en docs/ARQUITECTURA.md.
+config_version=5
+
+[application]
+
+config/name="CHIN"
+config/version="0.1.0"
+run/main_scene="res://arranque/arranque.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="CHIN"
+
+[autoload]
+
+Config="*res://compartido/config.gd"
+Red="*res://red/canal_red.gd"
+Guardado="*res://persistencia/guardado.gd"
+Catalogo="*res://cliente/recursos/catalogo.gd"
+Audio="*res://cliente/audio/gestor_audio.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[input]
+
+tocar_carril_izquierdo={
+"deadzone": 0.5,
+"events": []
+}
+tocar_carril_derecho={
+"deadzone": 0.5,
+"events": []
+}
+gritar_chin={
+"deadzone": 0.5,
+"events": []
+}
+decir_ultima_carta={
+"deadzone": 0.5,
+"events": []
+}
+decir_cartas_en_mano={
+"deadzone": 0.5,
+"events": []
+}
+pedir_saque={
+"deadzone": 0.5,
+"events": []
+}
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

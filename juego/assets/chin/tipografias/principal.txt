@@ -1,0 +1,2 @@
+MARCADOR DE ASSET
+Acá va principal.ttf, descargada de https://fonts.google.com (guardar también su licencia).

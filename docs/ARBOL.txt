@@ -1,0 +1,348 @@
+CHIN/
+├── arte_fuente/
+│   ├── chin/
+│   │   ├── cartas/
+│   │   │   └── oro_01.txt
+│   │   ├── fichas/
+│   │   │   └── ficha_roja.txt
+│   │   ├── interfaz/
+│   │   │   └── boton.txt
+│   │   └── mesa/
+│   │       └── fondo.txt
+│   ├── paletas/
+│   │   └── README.md
+│   ├── temporal_balatro/
+│   │   ├── cartas/
+│   │   │   └── oro_01.txt
+│   │   ├── fichas/
+│   │   │   └── ficha_roja.txt
+│   │   ├── interfaz/
+│   │   │   └── boton.txt
+│   │   └── mesa/
+│   │       └── fondo.txt
+│   └── README.md
+├── docs/
+│   ├── reglamento/
+│   │   └── CHIN_-_Reglamento_Oficial.pdf
+│   ├── ARBOL.txt
+│   ├── ARQUITECTURA.md
+│   ├── ASSETS.md
+│   ├── GUIA_EQUIPO.md
+│   └── PENDIENTES.md
+├── juego/
+│   ├── arranque/
+│   │   ├── README.md
+│   │   ├── arranque.gd
+│   │   └── arranque.tscn
+│   ├── assets/
+│   │   ├── chin/
+│   │   │   ├── audio/
+│   │   │   │   ├── efectos/
+│   │   │   │   │   ├── apuesta.txt
+│   │   │   │   │   ├── boton.txt
+│   │   │   │   │   ├── chin.txt
+│   │   │   │   │   ├── comodin.txt
+│   │   │   │   │   ├── cuenta_regresiva.txt
+│   │   │   │   │   ├── devolver_carta.txt
+│   │   │   │   │   ├── miti.txt
+│   │   │   │   │   ├── stackear.txt
+│   │   │   │   │   ├── tirar_carta.txt
+│   │   │   │   │   ├── ultima_carta.txt
+│   │   │   │   │   └── victoria.txt
+│   │   │   │   └── musica/
+│   │   │   │       ├── menu.txt
+│   │   │   │       └── partida.txt
+│   │   │   ├── cartas/
+│   │   │   │   ├── basto_01.txt
+│   │   │   │   ├── basto_02.txt
+│   │   │   │   ├── basto_03.txt
+│   │   │   │   ├── basto_04.txt
+│   │   │   │   ├── basto_05.txt
+│   │   │   │   ├── basto_06.txt
+│   │   │   │   ├── basto_07.txt
+│   │   │   │   ├── basto_08.txt
+│   │   │   │   ├── basto_09.txt
+│   │   │   │   ├── basto_10.txt
+│   │   │   │   ├── basto_11.txt
+│   │   │   │   ├── basto_12.txt
+│   │   │   │   ├── comodin.txt
+│   │   │   │   ├── copa_01.txt
+│   │   │   │   ├── copa_02.txt
+│   │   │   │   ├── copa_03.txt
+│   │   │   │   ├── copa_04.txt
+│   │   │   │   ├── copa_05.txt
+│   │   │   │   ├── copa_06.txt
+│   │   │   │   ├── copa_07.txt
+│   │   │   │   ├── copa_08.txt
+│   │   │   │   ├── copa_09.txt
+│   │   │   │   ├── copa_10.txt
+│   │   │   │   ├── copa_11.txt
+│   │   │   │   ├── copa_12.txt
+│   │   │   │   ├── espada_01.txt
+│   │   │   │   ├── espada_02.txt
+│   │   │   │   ├── espada_03.txt
+│   │   │   │   ├── espada_04.txt
+│   │   │   │   ├── espada_05.txt
+│   │   │   │   ├── espada_06.txt
+│   │   │   │   ├── espada_07.txt
+│   │   │   │   ├── espada_08.txt
+│   │   │   │   ├── espada_09.txt
+│   │   │   │   ├── espada_10.txt
+│   │   │   │   ├── espada_11.txt
+│   │   │   │   ├── espada_12.txt
+│   │   │   │   ├── oro_01.txt
+│   │   │   │   ├── oro_02.txt
+│   │   │   │   ├── oro_03.txt
+│   │   │   │   ├── oro_04.txt
+│   │   │   │   ├── oro_05.txt
+│   │   │   │   ├── oro_06.txt
+│   │   │   │   ├── oro_07.txt
+│   │   │   │   ├── oro_08.txt
+│   │   │   │   ├── oro_09.txt
+│   │   │   │   ├── oro_10.txt
+│   │   │   │   ├── oro_11.txt
+│   │   │   │   ├── oro_12.txt
+│   │   │   │   ├── reverso_j1.txt
+│   │   │   │   └── reverso_j2.txt
+│   │   │   ├── fichas/
+│   │   │   │   ├── ficha_azul.txt
+│   │   │   │   ├── ficha_blanca.txt
+│   │   │   │   ├── ficha_negra.txt
+│   │   │   │   ├── ficha_roja.txt
+│   │   │   │   └── ficha_verde.txt
+│   │   │   ├── iconos/
+│   │   │   │   └── ultima_carta.txt
+│   │   │   ├── interfaz/
+│   │   │   │   ├── boton.txt
+│   │   │   │   ├── cursor.txt
+│   │   │   │   └── panel.txt
+│   │   │   ├── mesa/
+│   │   │   │   └── fondo.txt
+│   │   │   ├── mesa_elementos/
+│   │   │   │   ├── mano_j1.txt
+│   │   │   │   ├── mano_j2.txt
+│   │   │   │   ├── marca_carril.txt
+│   │   │   │   └── marca_espacio.txt
+│   │   │   └── tipografias/
+│   │   │       └── principal.txt
+│   │   ├── temporal_balatro/
+│   │   │   ├── audio/
+│   │   │   │   ├── efectos/
+│   │   │   │   │   ├── apuesta.txt
+│   │   │   │   │   ├── boton.txt
+│   │   │   │   │   ├── chin.txt
+│   │   │   │   │   ├── comodin.txt
+│   │   │   │   │   ├── cuenta_regresiva.txt
+│   │   │   │   │   ├── devolver_carta.txt
+│   │   │   │   │   ├── miti.txt
+│   │   │   │   │   ├── stackear.txt
+│   │   │   │   │   ├── tirar_carta.txt
+│   │   │   │   │   ├── ultima_carta.txt
+│   │   │   │   │   └── victoria.txt
+│   │   │   │   └── musica/
+│   │   │   │       ├── menu.txt
+│   │   │   │       └── partida.txt
+│   │   │   ├── cartas/
+│   │   │   │   ├── basto_01.txt
+│   │   │   │   ├── basto_02.txt
+│   │   │   │   ├── basto_03.txt
+│   │   │   │   ├── basto_04.txt
+│   │   │   │   ├── basto_05.txt
+│   │   │   │   ├── basto_06.txt
+│   │   │   │   ├── basto_07.txt
+│   │   │   │   ├── basto_08.txt
+│   │   │   │   ├── basto_09.txt
+│   │   │   │   ├── basto_10.txt
+│   │   │   │   ├── basto_11.txt
+│   │   │   │   ├── basto_12.txt
+│   │   │   │   ├── comodin.txt
+│   │   │   │   ├── copa_01.txt
+│   │   │   │   ├── copa_02.txt
+│   │   │   │   ├── copa_03.txt
+│   │   │   │   ├── copa_04.txt
+│   │   │   │   ├── copa_05.txt
+│   │   │   │   ├── copa_06.txt
+│   │   │   │   ├── copa_07.txt
+│   │   │   │   ├── copa_08.txt
+│   │   │   │   ├── copa_09.txt
+│   │   │   │   ├── copa_10.txt
+│   │   │   │   ├── copa_11.txt
+│   │   │   │   ├── copa_12.txt
+│   │   │   │   ├── espada_01.txt
+│   │   │   │   ├── espada_02.txt
+│   │   │   │   ├── espada_03.txt
+│   │   │   │   ├── espada_04.txt
+│   │   │   │   ├── espada_05.txt
+│   │   │   │   ├── espada_06.txt
+│   │   │   │   ├── espada_07.txt
+│   │   │   │   ├── espada_08.txt
+│   │   │   │   ├── espada_09.txt
+│   │   │   │   ├── espada_10.txt
+│   │   │   │   ├── espada_11.txt
+│   │   │   │   ├── espada_12.txt
+│   │   │   │   ├── oro_01.txt
+│   │   │   │   ├── oro_02.txt
+│   │   │   │   ├── oro_03.txt
+│   │   │   │   ├── oro_04.txt
+│   │   │   │   ├── oro_05.txt
+│   │   │   │   ├── oro_06.txt
+│   │   │   │   ├── oro_07.txt
+│   │   │   │   ├── oro_08.txt
+│   │   │   │   ├── oro_09.txt
+│   │   │   │   ├── oro_10.txt
+│   │   │   │   ├── oro_11.txt
+│   │   │   │   ├── oro_12.txt
+│   │   │   │   ├── reverso_j1.txt
+│   │   │   │   └── reverso_j2.txt
+│   │   │   ├── fichas/
+│   │   │   │   ├── ficha_azul.txt
+│   │   │   │   ├── ficha_blanca.txt
+│   │   │   │   ├── ficha_negra.txt
+│   │   │   │   ├── ficha_roja.txt
+│   │   │   │   └── ficha_verde.txt
+│   │   │   ├── interfaz/
+│   │   │   │   ├── boton.txt
+│   │   │   │   ├── cursor.txt
+│   │   │   │   └── panel.txt
+│   │   │   ├── mesa/
+│   │   │   │   └── fondo.txt
+│   │   │   ├── mesa_elementos/
+│   │   │   │   ├── mano_j1.txt
+│   │   │   │   ├── mano_j2.txt
+│   │   │   │   ├── marca_carril.txt
+│   │   │   │   └── marca_espacio.txt
+│   │   │   └── tipografias/
+│   │   │       └── principal.txt
+│   │   └── README.md
+│   ├── cliente/
+│   │   ├── animaciones/
+│   │   │   ├── animaciones_cartas.gd
+│   │   │   └── efectos.gd
+│   │   ├── audio/
+│   │   │   └── gestor_audio.gd
+│   │   ├── control/
+│   │   │   ├── controlador_partida.gd
+│   │   │   └── entrada_jugador.gd
+│   │   ├── estilo/
+│   │   │   ├── paleta.gd
+│   │   │   └── tipografias.gd
+│   │   ├── menus/
+│   │   │   ├── creditos/
+│   │   │   │   ├── creditos.gd
+│   │   │   │   └── creditos.tscn
+│   │   │   ├── menu_principal/
+│   │   │   │   ├── menu_principal.gd
+│   │   │   │   └── menu_principal.tscn
+│   │   │   ├── opciones/
+│   │   │   │   ├── opciones.gd
+│   │   │   │   └── opciones.tscn
+│   │   │   └── sala_espera/
+│   │   │       ├── sala_espera.gd
+│   │   │       └── sala_espera.tscn
+│   │   ├── partida/
+│   │   │   ├── apuestas/
+│   │   │   │   ├── panel_apuestas.gd
+│   │   │   │   └── panel_apuestas.tscn
+│   │   │   ├── carril/
+│   │   │   │   ├── carril_visual.gd
+│   │   │   │   └── carril_visual.tscn
+│   │   │   ├── carta/
+│   │   │   │   ├── carta_visual.gd
+│   │   │   │   └── carta_visual.tscn
+│   │   │   ├── comodin/
+│   │   │   │   ├── selector_comodin.gd
+│   │   │   │   └── selector_comodin.tscn
+│   │   │   ├── disputa/
+│   │   │   │   ├── dialogo_disputa.gd
+│   │   │   │   └── dialogo_disputa.tscn
+│   │   │   ├── espacios/
+│   │   │   │   ├── espacios_visual.gd
+│   │   │   │   └── espacios_visual.tscn
+│   │   │   ├── hud/
+│   │   │   │   ├── hud.gd
+│   │   │   │   └── hud.tscn
+│   │   │   ├── mesa/
+│   │   │   │   ├── mesa.gd
+│   │   │   │   └── mesa.tscn
+│   │   │   └── resultado/
+│   │   │       ├── resultado.gd
+│   │   │       └── resultado.tscn
+│   │   ├── recursos/
+│   │   │   └── catalogo.gd
+│   │   └── README.md
+│   ├── compartido/
+│   │   ├── README.md
+│   │   ├── config.gd
+│   │   └── version.gd
+│   ├── herramientas/
+│   │   ├── README.md
+│   │   └── verificar_assets.gd
+│   ├── nucleo/
+│   │   ├── fichas/
+│   │   │   ├── apuestas.gd
+│   │   │   └── fichas.gd
+│   │   ├── flujo/
+│   │   │   ├── motor.gd
+│   │   │   ├── partida.gd
+│   │   │   └── ronda.gd
+│   │   ├── mensajes/
+│   │   │   ├── acciones.gd
+│   │   │   └── eventos.gd
+│   │   ├── modelo/
+│   │   │   ├── carril.gd
+│   │   │   ├── carta.gd
+│   │   │   ├── espacios.gd
+│   │   │   ├── estado_partida.gd
+│   │   │   ├── jugador.gd
+│   │   │   └── mazo.gd
+│   │   ├── reglas/
+│   │   │   ├── avisos.gd
+│   │   │   ├── chin.gd
+│   │   │   ├── comodines.gd
+│   │   │   ├── disputas.gd
+│   │   │   ├── escaleras.gd
+│   │   │   ├── lanzamiento.gd
+│   │   │   ├── miti.gd
+│   │   │   ├── saques.gd
+│   │   │   ├── stackear.gd
+│   │   │   └── victoria.gd
+│   │   └── README.md
+│   ├── persistencia/
+│   │   ├── migraciones/
+│   │   │   └── v001_inicial.gd
+│   │   ├── README.md
+│   │   ├── almacen_json.gd
+│   │   ├── guardado.gd
+│   │   └── migrador.gd
+│   ├── pruebas/
+│   │   ├── nucleo/
+│   │   │   ├── prueba_avisos.gd
+│   │   │   ├── prueba_chin.gd
+│   │   │   ├── prueba_comodines.gd
+│   │   │   ├── prueba_escaleras.gd
+│   │   │   ├── prueba_fichas.gd
+│   │   │   ├── prueba_miti.gd
+│   │   │   ├── prueba_saques.gd
+│   │   │   └── prueba_stackear.gd
+│   │   ├── persistencia/
+│   │   │   └── prueba_migraciones.gd
+│   │   ├── README.md
+│   │   └── ejecutar_pruebas.gd
+│   ├── red/
+│   │   ├── README.md
+│   │   ├── canal_red.gd
+│   │   ├── protocolo.gd
+│   │   ├── serializador.gd
+│   │   └── vista_jugador.gd
+│   ├── servidor/
+│   │   ├── README.md
+│   │   ├── arbitro_tiempo.gd
+│   │   ├── desconexiones.gd
+│   │   ├── gestor_salas.gd
+│   │   ├── sala.gd
+│   │   └── servidor.gd
+│   └── project.godot
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+└── README.md

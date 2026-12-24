@@ -1,0 +1,11 @@
+# Finales de línea iguales para todo el equipo
+* text=auto eol=lf
+
+# Binarios: Git no intenta mezclarlos ni cambiarles el final de línea
+*.png binary
+*.pxo binary
+*.wav binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.pdf binary

@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: tirar_carta.wav (sonido corto).
+Poner el archivo real con ese nombre y borrar este .txt.

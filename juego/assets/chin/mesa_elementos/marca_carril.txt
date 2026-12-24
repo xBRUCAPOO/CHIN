@@ -1,0 +1,3 @@
+MARCADOR DE ASSET
+Acá va: marca_carril.png (tamaño a definir).
+Poner el archivo real con ese nombre y borrar este .txt.

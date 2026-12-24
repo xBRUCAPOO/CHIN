@@ -1,0 +1,27 @@
+# Caché que Godot regenera solo (nunca se sube)
+.godot/
+/juego/.godot/
+
+# Compilaciones y exportaciones
+/builds/
+*.exe
+*.pck
+*.zip
+
+# Android (por si se agrega más adelante)
+/juego/android/
+
+# Archivos del sistema, editores y temporales
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*~
+
+# IMPORTANTE: los archivos *.import y *.uid SÍ se suben. Godot los necesita.
+
+# Los assets de Balatro tienen dueño: el repositorio debe ser PRIVADO.
+# Si algún día se hace público, descomentar estas dos líneas (y borrarlos del historial).
+# /juego/assets/temporal_balatro/
+# /arte_fuente/temporal_balatro/
